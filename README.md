@@ -99,7 +99,8 @@ python train_model.py
 # 4. Launch HeartCare-AI
 streamlit run app.py
 ```
-
+live Application:
+heartcare-ai.up.railway.app
 ---
 
 ## Ownership & Credits
