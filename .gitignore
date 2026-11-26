@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pdf
+patient_qr.png
+.DS_Store

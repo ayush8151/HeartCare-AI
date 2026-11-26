@@ -1,0 +1,324 @@
+{
+  "project": "HeartCare-AI",
+  "developer": "Ayush Anand",
+  "selected_model": "Extra Trees",
+  "dataset": {
+    "name": "UCI Heart Disease Multi-Cohort Dataset",
+    "total_records": 920,
+    "train_records": 736,
+    "test_records": 184,
+    "positive_rate": 55.33,
+    "cohorts": {
+      "Cleveland": 304,
+      "Hungary": 293,
+      "VA Long Beach": 200,
+      "Switzerland": 123
+    }
+  },
+  "benchmarks": [
+    {
+      "model": "Extra Trees",
+      "cv_roc_auc": 87.91,
+      "cv_accuracy": 80.17,
+      "test_accuracy": 80.43,
+      "test_precision": 80.56,
+      "test_recall": 85.29,
+      "test_f1": 82.86,
+      "test_roc_auc": 91.22
+    },
+    {
+      "model": "Random Forest",
+      "cv_roc_auc": 87.61,
+      "cv_accuracy": 80.17,
+      "test_accuracy": 80.98,
+      "test_precision": 80.18,
+      "test_recall": 87.25,
+      "test_f1": 83.57,
+      "test_roc_auc": 90.84
+    },
+    {
+      "model": "Gradient Boosting",
+      "cv_roc_auc": 86.81,
+      "cv_accuracy": 79.49,
+      "test_accuracy": 81.52,
+      "test_precision": 80.91,
+      "test_recall": 87.25,
+      "test_f1": 83.96,
+      "test_roc_auc": 90.41
+    },
+    {
+      "model": "Logistic Regression",
+      "cv_roc_auc": 87.66,
+      "cv_accuracy": 80.3,
+      "test_accuracy": 83.15,
+      "test_precision": 82.57,
+      "test_recall": 88.24,
+      "test_f1": 85.31,
+      "test_roc_auc": 88.33
+    }
+  ],
+  "confusion_matrix": [
+    [
+      61,
+      21
+    ],
+    [
+      15,
+      87
+    ]
+  ],
+  "roc_curve": {
+    "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      0.0122,
+      0.0122,
+      0.0366,
+      0.0366,
+      0.061,
+      0.061,
+      0.0854,
+      0.0854,
+      0.0976,
+      0.0976,
+      0.1098,
+      0.1098,
+      0.122,
+      0.122,
+      0.1341,
+      0.1341,
+      0.1585,
+      0.1585,
+      0.1707,
+      0.1707,
+      0.1829,
+      0.1829,
+      0.2195,
+      0.2195,
+      0.2439,
+      0.2439,
+      0.2561,
+      0.2561,
+      0.2683,
+      0.2683,
+      0.2805,
+      0.2805,
+      0.3049,
+      0.3049,
+      0.3171,
+      0.3171,
+      0.3537,
+      0.3537,
+      0.3659,
+      0.3659,
+      0.4024,
+      0.4024,
+      0.439,
+      0.439,
+      0.8902,
+      0.8902,
+      1.0
+    ],
+    "tpr": [
+      0.0,
+      0.0098,
+      0.5098,
+      0.5098,
+      0.5294,
+      0.5294,
+      0.5392,
+      0.5392,
+      0.6569,
+      0.6569,
+      0.6863,
+      0.6863,
+      0.6961,
+      0.6961,
+      0.7549,
+      0.7549,
+      0.7647,
+      0.7647,
+      0.7843,
+      0.7843,
+      0.8039,
+      0.8039,
+      0.8235,
+      0.8235,
+      0.8333,
+      0.8333,
+      0.8431,
+      0.8431,
+      0.8529,
+      0.8529,
+      0.8627,
+      0.8627,
+      0.902,
+      0.902,
+      0.9118,
+      0.9118,
+      0.9216,
+      0.9216,
+      0.9314,
+      0.9314,
+      0.9412,
+      0.9412,
+      0.9608,
+      0.9608,
+      0.9804,
+      0.9804,
+      0.9902,
+      0.9902,
+      1.0,
+      1.0
+    ]
+  },
+  "feature_importance": [
+    {
+      "feature": "cp",
+      "label": "Chest Pain Type",
+      "importance": 21.2
+    },
+    {
+      "feature": "exang",
+      "label": "Exercise-Induced Angina",
+      "importance": 20.82
+    },
+    {
+      "feature": "sex",
+      "label": "Biological Sex",
+      "importance": 10.05
+    },
+    {
+      "feature": "thal",
+      "label": "Thalassemia Defect",
+      "importance": 9.6
+    },
+    {
+      "feature": "oldpeak",
+      "label": "ST Depression (Oldpeak)",
+      "importance": 7.28
+    },
+    {
+      "feature": "thalch",
+      "label": "Max Heart Rate Achieved",
+      "importance": 6.85
+    },
+    {
+      "feature": "age",
+      "label": "Age (years)",
+      "importance": 6.44
+    },
+    {
+      "feature": "ca",
+      "label": "Major Vessels (Fluoroscopy)",
+      "importance": 3.5
+    },
+    {
+      "feature": "slope",
+      "label": "ST Segment Slope",
+      "importance": 3.4
+    },
+    {
+      "feature": "restecg",
+      "label": "Resting ECG",
+      "importance": 3.01
+    },
+    {
+      "feature": "chol",
+      "label": "Serum Cholesterol",
+      "importance": 2.74
+    },
+    {
+      "feature": "trestbps",
+      "label": "Resting Blood Pressure",
+      "importance": 2.56
+    },
+    {
+      "feature": "fbs",
+      "label": "Fasting Blood Sugar > 120",
+      "importance": 2.56
+    }
+  ],
+  "baseline_stats": {
+    "age": {
+      "median": 54.0,
+      "mean": 53.591,
+      "min": 28.0,
+      "max": 77.0
+    },
+    "sex": {
+      "median": 1.0,
+      "mean": 0.784,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "cp": {
+      "median": 3.0,
+      "mean": 2.245,
+      "min": 0.0,
+      "max": 3.0
+    },
+    "trestbps": {
+      "median": 130.0,
+      "mean": 132.083,
+      "min": 80.0,
+      "max": 200.0
+    },
+    "chol": {
+      "median": 239.5,
+      "mean": 245.059,
+      "min": 85.0,
+      "max": 603.0
+    },
+    "fbs": {
+      "median": 0.0,
+      "mean": 0.147,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "restecg": {
+      "median": 0.0,
+      "mean": 0.614,
+      "min": 0.0,
+      "max": 2.0
+    },
+    "thalch": {
+      "median": 140.0,
+      "mean": 137.793,
+      "min": 63.0,
+      "max": 202.0
+    },
+    "exang": {
+      "median": 0.0,
+      "mean": 0.371,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "oldpeak": {
+      "median": 0.5,
+      "mean": 0.856,
+      "min": -2.6,
+      "max": 6.2
+    },
+    "slope": {
+      "median": 1.0,
+      "mean": 0.834,
+      "min": 0.0,
+      "max": 2.0
+    },
+    "ca": {
+      "median": 0.0,
+      "mean": 0.22,
+      "min": 0.0,
+      "max": 3.0
+    },
+    "thal": {
+      "median": 2.0,
+      "mean": 1.999,
+      "min": 1.0,
+      "max": 3.0
+    }
+  },
+  "baseline_risk_prob": 60.92
+}
